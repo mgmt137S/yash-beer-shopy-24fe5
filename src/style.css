@@ -9,3 +9,5 @@
 @media(max-width:560px){.report-bar-row{grid-template-columns:65px minmax(40px,1fr) 75px}.report-bar-row small{display:none}.custom-dates{flex-direction:column}.custom-dates label{width:100%}}
 
 .usage-row{display:flex;justify-content:space-between;font-size:12px;margin:16px 0 8px}.usage-row b{font:700 13px Manrope}.usage-track{height:10px;background:#eaf0e9;border-radius:20px;overflow:hidden}.usage-track i{display:block;height:100%;background:linear-gradient(90deg,#0b7851,#e99a14);border-radius:20px}
+
+.fridge-reminder{justify-content:flex-start;background:#fff5dc;color:#835800;border:1px solid #f1dfb6}.fridge-reminder span{margin-left:auto;font-size:11px}.simple-row small.block{display:block;margin-top:4px}.summary-strip span{display:flex;align-items:center;gap:5px}.summary-strip b{margin-left:3px}@media(max-width:560px){.fridge-reminder{align-items:flex-start;flex-wrap:wrap}.fridge-reminder span{width:100%;margin-left:26px}}
